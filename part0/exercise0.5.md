@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     participant browser
     participant server
@@ -26,3 +27,4 @@ sequenceDiagram
 
     Note right of browser: The browser uses JavaScript to render the notes on the page
     Note right of browser: The SPA manipulates the page content without loading a new HTML page
+```

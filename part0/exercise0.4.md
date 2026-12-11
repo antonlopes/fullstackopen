@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     participant browser
     participant server
@@ -40,3 +41,4 @@ sequenceDiagram
     deactivate server
 
     Note right of browser: The browser renders the notes list, now including the new note
+```

@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     participant browser
     participant server
@@ -10,6 +11,7 @@ sequenceDiagram
 
     Note right of browser: The browser creates a new note object with content and date
     Note right of browser: The new note is added to the local notes array
+    Note right of browser: The browser clears the text input field
     Note right of browser: The browser redraws the notes list on the page
 
     browser->>server: POST https://studies.cs.helsinki.fi/exampleapp/new_note_spa
@@ -26,3 +28,4 @@ sequenceDiagram
 
     Note right of browser: The browser stays on the same page
     Note right of browser: No redirect or page reload happens
+```
