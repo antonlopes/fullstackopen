@@ -14,6 +14,8 @@ sequenceDiagram
     Note right of browser: The browser clears the text input field
     Note right of browser: The browser redraws the notes list on the page
 
+    Note right of browser: The note object is serialized using JSON.stringify(note)
+
     browser->>server: POST https://studies.cs.helsinki.fi/exampleapp/new_note_spa
     activate server
 
@@ -21,7 +23,7 @@ sequenceDiagram
     Note right of browser: Content-Type: application/json
 
     Note right of server: The server receives the JSON data
-    Note right of server: The server stores the new note
+    Note right of server: The server adds the new note to the notes array
 
     server-->>browser: HTTP 201 Created
     deactivate server

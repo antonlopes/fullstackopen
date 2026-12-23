@@ -9,6 +9,8 @@ sequenceDiagram
     browser->>server: POST https://studies.cs.helsinki.fi/exampleapp/new_note
     activate server
 
+    Note right of browser: The note content is sent in the request body as form data
+
     Note right of server: The server reads the submitted content from req.body.note
     Note right of server: The server creates a new note with content and date
     Note right of server: The new note is added to the notes array
@@ -40,5 +42,5 @@ sequenceDiagram
     server-->>browser: [{ "content": "new note", "date": "..." }, ... ]
     deactivate server
 
-    Note right of browser: The browser renders the notes list, now including the new note
+    Note right of browser: The callback function renders the updated notes list using the DOM API
 ```

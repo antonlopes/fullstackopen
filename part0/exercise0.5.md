@@ -25,6 +25,6 @@ sequenceDiagram
     server-->>browser: [{ "content": "HTML is easy", "date": "2023-1-1" }, ... ]
     deactivate server
 
-    Note right of browser: The browser uses JavaScript to render the notes on the page
+    Note right of browser: The callback function renders the notes using the DOM API
     Note right of browser: The SPA manipulates the page content without loading a new HTML page
 ```
