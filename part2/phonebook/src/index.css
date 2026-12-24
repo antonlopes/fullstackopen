@@ -1,5 +1,5 @@
-.success {
-  color: green;
+.success,
+.error {
   background: lightgrey;
   font-size: 20px;
   border-style: solid;
@@ -8,13 +8,10 @@
   margin-bottom: 10px;
 }
 
+.success {
+  color: green;
+}
 
 .error {
   color: red;
-  background: lightgrey;
-  font-size: 20px;
-  border-style: solid;
-  border-radius: 5px;
-  padding: 10px;
-  margin-bottom: 10px;
 }

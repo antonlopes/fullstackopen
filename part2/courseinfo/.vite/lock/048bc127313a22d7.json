@@ -1,0 +1,12 @@
+{
+  "command": "dev",
+  "root": "/Users/antonlopes/Downloads/1. Projetos Ativos/FSO playground/courseinfo",
+  "configFile": null,
+  "mode": "development",
+  "pid": 3215,
+  "startTime": "darwin:Wed Dec 16 19:14:42 2026",
+  "urls": {
+    "local": ["http://localhost:5173/"],
+    "network": []
+  }
+}
