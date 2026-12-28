@@ -1,0 +1,65 @@
+
+@baseUrl = http://localhost:3001
+@personId = REPLACE_WITH_PERSON_ID
+
+### Get all persons
+GET {{baseUrl}}/api/persons
+
+### Get phonebook information
+GET {{baseUrl}}/info
+
+### Get a person
+GET {{baseUrl}}/api/persons/{{personId}}
+
+### Create a person
+POST {{baseUrl}}/api/persons
+Content-Type: application/json
+
+{
+  "name": "Test Person",
+  "number": "040-1234567"
+}
+
+### Update a person
+PUT {{baseUrl}}/api/persons/{{personId}}
+Content-Type: application/json
+
+{
+  "name": "Test Person",
+  "number": "050-7654321"
+}
+
+### Delete a person
+DELETE {{baseUrl}}/api/persons/{{personId}}
+
+### Create a person with an invalid name
+POST {{baseUrl}}/api/persons
+Content-Type: application/json
+
+{
+  "name": "Al",
+  "number": "040-1234567"
+}
+
+### Create a person with an invalid phone number
+POST {{baseUrl}}/api/persons
+Content-Type: application/json
+
+{
+  "name": "Test Person",
+  "number": "1-1234567"
+}
+
+### Create a person without a phone number
+POST {{baseUrl}}/api/persons
+Content-Type: application/json
+
+{
+  "name": "Test Person"
+}
+
+### Get a person with a malformed ID
+GET {{baseUrl}}/api/persons/invalid-id
+
+### Get a nonexistent person
+GET {{baseUrl}}/api/persons/000000000000000000000000
